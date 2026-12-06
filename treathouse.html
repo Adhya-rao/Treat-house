@@ -1,0 +1,1424 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b25">
+
+<title>Treat House | Celebrate Your Dream Day</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green: #102b25;
+  --green-light: #1b4035;
+  --cream: #f7f2e8;
+  --orange: #e98b43;
+  --gold: #e8bd78;
+  --white: #fffdf8;
+  --muted: #a9b8ae;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--green);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font: inherit;
+}
+
+/* NAVIGATION */
+
+header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background: rgba(16,43,37,.94);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(255,255,255,.09);
+}
+
+.navbar {
+  max-width: 1250px;
+  height: 82px;
+  margin: auto;
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+}
+
+.logo img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.logo-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: -.7px;
+}
+
+.logo-text span {
+  color: var(--orange);
+}
+
+.nav-links {
+  display: flex;
+  gap: 34px;
+  list-style: none;
+  align-items: center;
+}
+
+.nav-links a {
+  color: #e5eee8;
+  font-size: 13px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.nav-button {
+  background: var(--orange);
+  color: #1c241d !important;
+  padding: 13px 23px;
+  border-radius: 30px;
+  font-weight: 800 !important;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 29px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 790px;
+  background:
+    radial-gradient(circle at 75% 40%, rgba(54,100,76,.38), transparent 36%),
+    linear-gradient(115deg, #0b201b, #16392f 70%, #0d2922);
+  color: white;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 145px 7% 90px;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 550px;
+  height: 550px;
+  border: 1px solid rgba(232,189,120,.13);
+  border-radius: 50%;
+  top: 12%;
+  right: 7%;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 430px;
+  height: 430px;
+  border: 1px solid rgba(232,189,120,.1);
+  border-radius: 50%;
+  top: 20%;
+  right: 11%;
+}
+
+.hero-content {
+  max-width: 1250px;
+  width: 100%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-tag {
+  color: var(--gold);
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 4px;
+  font-weight: 800;
+  margin-bottom: 26px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hero-tag::before {
+  content: "";
+  height: 1px;
+  width: 38px;
+  background: var(--orange);
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 6.3vw, 84px);
+  line-height: 1.08;
+  max-width: 650px;
+  font-weight: 600;
+}
+
+.hero h1 span {
+  color: var(--orange);
+  font-style: italic;
+}
+
+.hero-description {
+  max-width: 470px;
+  margin-top: 26px;
+  color: #c0d0c6;
+  line-height: 1.9;
+  font-size: 15px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 35px;
+  flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 27px;
+  border-radius: 40px;
+  font-size: 13px;
+  font-weight: 800;
+  transition: .3s;
+}
+
+.primary-button {
+  background: var(--orange);
+  color: #192b23;
+}
+
+.primary-button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(233,139,67,.25);
+}
+
+.secondary-button {
+  border: 1px solid rgba(255,255,255,.4);
+  color: white;
+}
+
+.secondary-button:hover {
+  background: white;
+  color: var(--green);
+}
+
+.hero-note {
+  margin-top: 48px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #aebfb4;
+  font-size: 12px;
+}
+
+.hero-note strong {
+  color: var(--gold);
+}
+
+/* HERO 3D IMAGE AREA */
+
+.hero-visual {
+  position: relative;
+  height: 520px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 1100px;
+}
+
+.hero-main-image {
+  width: 330px;
+  height: 390px;
+  object-fit: cover;
+  border-radius: 180px 180px 35px 35px;
+  border: 7px solid rgba(255,255,255,.12);
+  box-shadow: 0 30px 90px rgba(0,0,0,.5);
+  position: relative;
+  z-index: 2;
+  animation: mainFloat 5s ease-in-out infinite;
+}
+
+.orbit {
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  border: 1px solid rgba(232,189,120,.35);
+  border-radius: 50%;
+  animation: rotateOrbit 22s linear infinite;
+}
+
+.orbit-two {
+  width: 530px;
+  height: 310px;
+  transform: rotate(-35deg);
+  border-color: rgba(233,139,67,.35);
+  animation: rotateOrbitTwo 18s linear infinite;
+}
+
+.floating-food {
+  position: absolute;
+  width: 125px;
+  height: 125px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid rgba(255,255,255,.85);
+  box-shadow: 0 15px 40px rgba(0,0,0,.45);
+  z-index: 4;
+}
+
+.food-one {
+  top: 20px;
+  right: 0;
+  animation: foodFloat 5s ease-in-out infinite;
+}
+
+.food-two {
+  bottom: 20px;
+  left: 0;
+  animation: foodFloat 6s ease-in-out infinite reverse;
+}
+
+.food-three {
+  top: 50%;
+  right: -35px;
+  width: 95px;
+  height: 95px;
+  animation: foodFloat 4.5s ease-in-out infinite;
+}
+
+@keyframes mainFloat {
+  0%,100% { transform: translateY(0) rotateY(-7deg); }
+  50% { transform: translateY(-17px) rotateY(7deg); }
+}
+
+@keyframes foodFloat {
+  0%,100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-25px) rotate(9deg); }
+}
+
+@keyframes rotateOrbit {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes rotateOrbitTwo {
+  to { transform: rotate(325deg); }
+}
+
+/* GENERAL */
+
+.section {
+  padding: 105px 7%;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 55px;
+}
+
+.eyebrow {
+  color: #c36d34;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 4vw, 52px);
+  line-height: 1.2;
+}
+
+.section-heading p {
+  color: #777e76;
+  line-height: 1.8;
+  font-size: 14px;
+  margin-top: 16px;
+}
+
+/* ABOUT */
+
+.about {
+  background: var(--cream);
+}
+
+.about-grid {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 75px;
+  align-items: center;
+}
+
+.about-image-wrap {
+  position: relative;
+  padding: 0 25px 25px 0;
+}
+
+.about-image-wrap::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 75%;
+  height: 75%;
+  background: var(--orange);
+  border-radius: 10px;
+  z-index: 0;
+}
+
+.about-image {
+  width: 100%;
+  height: 470px;
+  object-fit: cover;
+  border-radius: 9px;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 20px 50px rgba(0,0,0,.13);
+}
+
+.about-copy h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 46px;
+  line-height: 1.18;
+  margin-bottom: 23px;
+}
+
+.about-copy h2 span {
+  color: #c56e39;
+  font-style: italic;
+}
+
+.about-copy p {
+  color: #747b73;
+  line-height: 1.95;
+  font-size: 14px;
+  margin-bottom: 17px;
+}
+
+.about-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.feature {
+  padding: 17px;
+  background: #fffaf1;
+  border: 1px solid #eee3d2;
+  border-radius: 10px;
+}
+
+.feature strong {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.feature span {
+  color: #85877d;
+  font-size: 11px;
+}
+
+/* MENU */
+
+.menu-section {
+  background: var(--green);
+  color: white;
+}
+
+.menu-section .section-heading p {
+  color: #b8c7bd;
+}
+
+.menu-section .eyebrow {
+  color: var(--gold);
+}
+
+.menu-grid {
+  max-width: 1180px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.menu-card {
+  background: #1a3b31;
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 17px;
+  overflow: hidden;
+  transition: .4s;
+}
+
+.menu-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 40px rgba(0,0,0,.3);
+}
+
+.menu-image {
+  height: 240px;
+  width: 100%;
+  object-fit: cover;
+  transition: .5s;
+}
+
+.menu-card:hover .menu-image {
+  transform: scale(1.06);
+}
+
+.menu-image-wrap {
+  overflow: hidden;
+  position: relative;
+}
+
+.menu-info {
+  padding: 23px;
+}
+
+.menu-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.menu-info p {
+  color: #b8c7bd;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* GALLERY */
+
+.gallery {
+  background: #eee8db;
+}
+
+.gallery-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 220px;
+  gap: 15px;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: 13px;
+  overflow: hidden;
+  background: #d5d1c5;
+}
+
+.gallery-item:first-child {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.gallery-item:nth-child(4) {
+  grid-column: span 2;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .6s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.1) rotate(1deg);
+}
+
+.gallery-caption {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  padding: 35px 18px 18px;
+  color: white;
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  background: linear-gradient(transparent, rgba(0,0,0,.7));
+}
+
+/* EXPERIENCE BANNER */
+
+.experience {
+  background:
+    linear-gradient(rgba(9,30,24,.86), rgba(9,30,24,.88)),
+    url('images/interior.webp') center/cover fixed;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.experience h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 5vw, 57px);
+  max-width: 800px;
+  margin: 0 auto 20px;
+}
+
+.experience p {
+  color: #c4d1c7;
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.experience .primary-button {
+  margin-top: 30px;
+}
+
+/* VISIT */
+
+.visit {
+  background: var(--cream);
+}
+
+.visit-grid {
+  max-width: 1050px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.visit-image {
+  height: 400px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 20px 50px rgba(0,0,0,.13);
+}
+
+.visit-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 43px;
+  margin-bottom: 18px;
+}
+
+.visit-content p {
+  color: #73796f;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.visit-detail {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #e6ddcd;
+}
+
+.detail-icon {
+  width: 43px;
+  height: 43px;
+  background: #e9ddc9;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 20px;
+}
+
+.visit-detail strong {
+  display: block;
+  font-size: 13px;
+}
+
+.visit-detail span {
+  color: #85877d;
+  font-size: 12px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #0b211b;
+  color: white;
+  padding: 65px 7% 25px;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 50px;
+}
+
+.footer-brand h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.footer-brand h2 span {
+  color: var(--orange);
+}
+
+.footer-brand p {
+  max-width: 350px;
+  color: #a9b9ae;
+  line-height: 1.8;
+  font-size: 13px;
+}
+
+.footer-column h3 {
+  color: var(--gold);
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.footer-column a {
+  display: block;
+  color: #a9b9ae;
+  font-size: 13px;
+  margin-bottom: 13px;
+  transition: .3s;
+}
+
+.footer-column a:hover {
+  color: white;
+}
+
+.copyright {
+  max-width: 1200px;
+  margin: 45px auto 0;
+  padding-top: 23px;
+  border-top: 1px solid rgba(255,255,255,.12);
+  color: #82958a;
+  font-size: 11px;
+  text-align: center;
+}
+
+/* IMAGE FALLBACK */
+
+img {
+  background: linear-gradient(135deg, #d9dfd2, #eee5d4);
+}
+
+img.image-failed {
+  object-fit: contain;
+  padding: 25px;
+  color: var(--green);
+  font-size: 13px;
+}
+
+/* SCROLL ANIMATION */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 950px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-tag {
+    justify-content: center;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-actions,
+  .hero-note {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    height: 480px;
+  }
+
+  .about-grid {
+    gap: 40px;
+  }
+
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 700px) {
+  .navbar {
+    height: 70px;
+    padding: 0 20px;
+  }
+
+  .logo-text {
+    font-size: 23px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: #102b25;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+    display: none;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hero {
+    padding: 130px 20px 65px;
+    min-height: auto;
+  }
+
+  .hero h1 {
+    font-size: 49px;
+  }
+
+  .hero-visual {
+    height: 400px;
+  }
+
+  .hero-main-image {
+    width: 245px;
+    height: 300px;
+  }
+
+  .orbit {
+    width: 310px;
+    height: 310px;
+  }
+
+  .orbit-two {
+    width: 350px;
+    height: 230px;
+  }
+
+  .floating-food {
+    width: 85px;
+    height: 85px;
+  }
+
+  .food-three {
+    width: 70px;
+    height: 70px;
+    right: -5px;
+  }
+
+  .section {
+    padding: 75px 22px;
+  }
+
+  .about-grid,
+  .visit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-image {
+    height: 350px;
+  }
+
+  .about-copy h2 {
+    font-size: 38px;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 160px;
+  }
+
+  .gallery-item:first-child {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+  .gallery-item:nth-child(4) {
+    grid-column: span 1;
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .visit-image {
+    height: 300px;
+  }
+
+  .experience {
+    background-attachment: scroll;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar">
+    <a href="#home" class="logo">
+      <img src="images/logo.webp" alt="Treat House logo">
+      <div class="logo-text">Treat <span>House.</span></div>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Our Menu</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#visit">Visit Us</a></li>
+      <li><a class="nav-button" href="#menu">Explore Treats ↗</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="hero-content">
+
+    <div class="hero-text">
+      <div class="hero-tag">Welcome to Treat House</div>
+
+      <h1>
+        A Little Taste
+        Of <span>Happiness.</span>
+      </h1>
+
+      <p class="hero-description">
+        Great food, refreshing drinks and beautiful moments.
+        Step into Treat House and make every visit a little celebration.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#menu" class="primary-button">Explore Our Menu ↗</a>
+        <a href="#about" class="secondary-button">Discover Our Story</a>
+      </div>
+
+      <div class="hero-note">
+        <strong>✦</strong>
+        GOOD FOOD · GOOD MOOD · GREAT MEMORIES
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="orbit"></div>
+      <div class="orbit orbit-two"></div>
+
+      <img class="hero-main-image"
+           src="images/coffee.webp"
+           alt="Treat House coffee">
+
+      <img class="floating-food food-one"
+           src="images/exterior.webp"
+           alt="Treat House exterior">
+
+      <img class="floating-food food-two"
+           src="images/omelette.webp"
+           alt="Delicious omelette">
+
+      <img class="floating-food food-three"
+           src="images/sandwich.webp"
+           alt="Fresh sandwich">
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="section about" id="about">
+  <div class="about-grid">
+
+    <div class="about-image-wrap reveal">
+      <img class="about-image"
+           src="images/interior.webp"
+           alt="Treat House restaurant interior">
+    </div>
+
+    <div class="about-copy reveal">
+      <div class="eyebrow">Our Story</div>
+
+      <h2>
+        More Than Food.
+        <span>It's an Experience.</span>
+      </h2>
+
+      <p>
+        Welcome to Treat House, a place where delicious flavours
+        meet a lively atmosphere. Whether you're catching up with
+        friends, enjoying a refreshing drink or taking a break,
+        there's always a reason to visit.
+      </p>
+
+      <p>
+        From tasty bites to delightful drinks, we bring together
+        good food and good company to make your moments special.
+      </p>
+
+      <div class="about-features">
+        <div class="feature">
+          <strong>Fresh</strong>
+          <span>Delicious moments</span>
+        </div>
+
+        <div class="feature">
+          <strong>Fun</strong>
+          <span>Relaxed atmosphere</span>
+        </div>
+
+        <div class="feature">
+          <strong>Friends</strong>
+          <span>Moments together</span>
+        </div>
+
+        <div class="feature">
+          <strong>Flavour</strong>
+          <span>Something to enjoy</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MENU -->
+
+<section class="section menu-section" id="menu">
+
+  <div class="section-heading reveal">
+    <div class="eyebrow">Made to Delight</div>
+    <h2>Discover Our Favourites</h2>
+    <p>
+      Explore a few of the delicious treats and refreshing
+      favourites captured at Treat House.
+    </p>
+  </div>
+
+  <div class="menu-grid">
+
+    <article class="menu-card reveal">
+      <div class="menu-image-wrap">
+        <img class="menu-image"
+             src="images/coffee.webp"
+             alt="Treat House coffee">
+      </div>
+      <div class="menu-info">
+        <h3>Coffee Moments</h3>
+        <p>A comforting coffee for relaxed, feel-good moments.</p>
+      </div>
+    </article>
+
+    <article class="menu-card reveal">
+      <div class="menu-image-wrap">
+        <img class="menu-image"
+             src="images/interior.webp"
+             alt="Treat House restaurant interior">
+      </div>
+      <div class="menu-info">
+        <h3>Cosy Spaces</h3>
+        <p>A welcoming place to relax, connect and enjoy.</p>
+      </div>
+    </article>
+
+    <article class="menu-card reveal">
+      <div class="menu-image-wrap">
+        <img class="menu-image"
+             src="images/sandwich.webp"
+             alt="Treat House sandwich">
+      </div>
+      <div class="menu-info">
+        <h3>Sandwich Specials</h3>
+        <p>Delicious bites made for sharing and enjoying.</p>
+      </div>
+    </article>
+
+    <article class="menu-card reveal">
+      <div class="menu-image-wrap">
+        <img class="menu-image"
+             src="images/omelette.webp"
+             alt="Treat House omelette">
+      </div>
+      <div class="menu-info">
+        <h3>Breakfast Bites</h3>
+        <p>Start your food journey with something delicious.</p>
+      </div>
+    </article>
+
+    <article class="menu-card reveal">
+      <div class="menu-image-wrap">
+        <img class="menu-image"
+             src="images/exterior.webp"
+             alt="Treat House exterior">
+      </div>
+      <div class="menu-info">
+        <h3>Outdoor Charm</h3>
+        <p>Find a lively and colourful spot for every celebration.</p>
+      </div>
+    </article>
+
+    <article class="menu-card reveal">
+      <div class="menu-image-wrap">
+        <img class="menu-image"
+             src="images/enterance.webp"
+             alt="Treat House entrance">
+      </div>
+      <div class="menu-info">
+        <h3>Warm Welcome</h3>
+        <p>Step in and make every visit a little celebration.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="section gallery" id="gallery">
+
+  <div class="section-heading reveal">
+    <div class="eyebrow">A Glimpse Inside</div>
+    <h2>Moments at Treat House</h2>
+    <p>
+      A little look at our space, our food and the atmosphere
+      that makes every visit memorable.
+    </p>
+  </div>
+
+  <div class="gallery-grid">
+
+    <div class="gallery-item reveal">
+      <img src="images/enterance.webp" alt="Treat House entrance">
+      <div class="gallery-caption">Welcome to Treat House</div>
+    </div>
+
+    <div class="gallery-item reveal">
+      <img src="images/exterior.webp" alt="Treat House exterior">
+      <div class="gallery-caption">Our Exterior</div>
+    </div>
+
+    <div class="gallery-item reveal">
+      <img src="images/coffee.webp" alt="Coffee and chocolate drink">
+      <div class="gallery-caption">Coffee Moments</div>
+    </div>
+
+    <div class="gallery-item reveal">
+      <img src="images/sandwich.webp" alt="Sandwich and fries">
+      <div class="gallery-caption">Delicious Bites</div>
+    </div>
+
+    <div class="gallery-item reveal">
+      <img src="images/interior.webp" alt="Restaurant seating">
+      <div class="gallery-caption">Our Space</div>
+    </div>
+
+    <div class="gallery-item reveal">
+      <img src="images/omelette.webp" alt="Treat House omelette">
+      <div class="gallery-caption">Breakfast Bites</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section class="experience">
+  <div class="reveal">
+    <div class="eyebrow">Your Happy Place</div>
+
+    <h2>Celebrate Your Dream Day.</h2>
+
+    <p>
+      Bring your favourite people, enjoy delicious treats
+      and create memories worth coming back for.
+      Your next happy moment starts at Treat House.
+    </p>
+
+    <a href="#visit" class="primary-button">Come Visit Us ↗</a>
+  </div>
+</section>
+
+<!-- VISIT -->
+
+<section class="section visit" id="visit">
+
+  <div class="visit-grid">
+
+    <div class="reveal">
+      <img class="visit-image"
+           src="images/exterior.webp"
+           alt="Treat House exterior">
+    </div>
+
+    <div class="visit-content reveal">
+      <div class="eyebrow">Come Say Hello</div>
+
+      <h2>Find Your Way to Treat House.</h2>
+
+      <p>
+        Good food tastes even better when shared.
+        Visit Treat House and enjoy a lovely time with
+        your friends and family.
+      </p>
+
+      <div class="visit-detail">
+        <div class="detail-icon">📍</div>
+        <div>
+          <strong>Visit Us</strong>
+          <span>Find Treat House on Google Maps</span>
+        </div>
+      </div>
+
+      <div class="visit-detail">
+        <div class="detail-icon">🍽️</div>
+        <div>
+          <strong>Food & Drinks</strong>
+          <span>Explore our delicious favourites</span>
+        </div>
+      </div>
+
+      <div class="visit-detail">
+        <div class="detail-icon">✨</div>
+        <div>
+          <strong>Good Times</strong>
+          <span>Make every visit memorable</span>
+        </div>
+      </div>
+
+      <a class="primary-button"
+         href="https://www.google.com/maps/search/?api=1&query=Treat+House"
+         target="_blank"
+         rel="noopener"
+         style="margin-top:25px">
+         Get Directions ↗
+      </a>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="footer-inner">
+
+    <div class="footer-brand">
+      <h2>Treat <span>House.</span></h2>
+      <p>
+        Celebrate your dream day. Great food, refreshing drinks
+        and beautiful memories. Welcome to Treat House.
+      </p>
+    </div>
+
+    <div class="footer-column">
+      <h3>Explore</h3>
+      <a href="#home">Home</a>
+      <a href="#about">Our Story</a>
+      <a href="#menu">Our Favourites</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit Us</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>Discover</h3>
+      <a href="#menu">Food & Drinks</a>
+      <a href="#gallery">Our Restaurant</a>
+      <a href="#visit">Get Directions</a>
+    </div>
+
+  </div>
+
+  <div class="copyright">
+    © <span id="year"></span> Treat House. All Rights Reserved.
+  </div>
+</footer>
+
+<script>
+
+// MOBILE NAVIGATION
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+  navLinks.classList.toggle("active");
+  menuToggle.textContent =
+    navLinks.classList.contains("active") ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("active");
+    menuToggle.textContent = "☰";
+  });
+});
+
+// SCROLL REVEAL
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+
+// IMAGE ERROR HANDLING
+
+document.querySelectorAll("img").forEach(img => {
+  img.addEventListener("error", () => {
+    img.classList.add("image-failed");
+    img.alt = "Treat House image - add the correct photo to the images folder";
+    img.style.display = "none";
+
+    const fallback = document.createElement("div");
+    fallback.textContent = "✦ Treat House";
+    fallback.style.cssText = `
+      min-height:120px;
+      height:100%;
+      width:100%;
+      display:grid;
+      place-items:center;
+      background:linear-gradient(135deg,#e6dfce,#bdc9b6);
+      color:#102b25;
+      font-family:Georgia,serif;
+      font-size:20px;
+      font-weight:bold;
+      text-align:center;
+    `;
+
+    img.parentElement.appendChild(fallback);
+  }, { once: true });
+});
+
+// FOOTER YEAR
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
